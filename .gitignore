@@ -1,0 +1,4 @@
+# 168 MB, over GitHub's file limit; get it from the Drive release
+cpu_handover/final_adapter/adapter_model.safetensors
+__pycache__/
+*.pyc

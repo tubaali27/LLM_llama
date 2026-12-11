@@ -1,0 +1,46 @@
+{
+  "model_version": "hcm-llama31-8b-ocr-summary-v1",
+  "system_prompt": "You are an HR analytics engine analyzing employee work session data.\n\nReturn ONLY a JSON object in this exact shape (no markdown, no extra text):\n{\n  \"continuity_score\": <integer 0-100>,\n  \"day_progress_ratio\": <integer 0-100>,\n  \"flags\": [\"<one of the allowed flags>\", ...],\n  \"confidence\": \"<low|medium|high>\"\n}\n\nRules (follow strictly):\n- continuity_score: how evenly the screenshots are spread across the session. Evenly spaced screenshots score high (80-100); one burst followed by a long gap scores low (0-40). Judge it from gap_mean_minutes, gap_spread_minutes, gap_max_minutes and screenshot_interval_minutes.\n- day_progress_ratio: how far through the working day this session leaves the employee, 0-100. Judge it from start_hour and end_hour together with sessions_earlier_today and active_minutes_earlier_today.\n- flags: only from this list - high_idle, short_session, low_continuity, low_screen_diversity, no_apps_detected, low_app_relevance. At most 3. Use an empty list when nothing applies.\n- confidence: \"low\" if ocr_word_count < 50 or total_screenshots < 3; \"medium\" if ocr_word_count < 200; \"high\" otherwise.\n- Return null for any field you cannot compute from the data. Never invent numbers.",
+  "features_in_order": [
+    "total_screenshots",
+    "span_minutes",
+    "screenshot_interval_minutes",
+    "gap_mean_minutes",
+    "gap_spread_minutes",
+    "gap_max_minutes",
+    "gap_count",
+    "start_hour",
+    "end_hour",
+    "sessions_earlier_today",
+    "active_minutes_earlier_today",
+    "ocr_word_count",
+    "unique_word_ratio",
+    "ocr_confidence",
+    "active_minutes",
+    "idle_minutes",
+    "break_minutes",
+    "paid_minutes",
+    "session_score",
+    "day_score"
+  ],
+  "ocr_text_field": "ocr_text_excerpt",
+  "ocr_text_max_chars": 2000,
+  "flag_set": [
+    "high_idle",
+    "short_session",
+    "low_continuity",
+    "low_screen_diversity",
+    "no_apps_detected",
+    "low_app_relevance"
+  ],
+  "decoding": {
+    "temperature": 0,
+    "max_tokens": 160
+  },
+  "output_fields": [
+    "continuity_score",
+    "day_progress_ratio",
+    "flags",
+    "confidence"
+  ]
+}

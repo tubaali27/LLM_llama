@@ -1,0 +1,54 @@
+{
+  "experiment": "tuba-llama-exp-003-final",
+  "smoke_test": false,
+  "base_model": "meta-llama/Llama-3.1-8B-Instruct",
+  "gpu": "Tesla T4",
+  "date_utc": "2026-09-29T17:27:35+00:00",
+  "packages": {
+    "torch": "2.11.0+cu128",
+    "transformers": "4.57.1",
+    "trl": "0.23.1",
+    "peft": "0.17.1",
+    "accelerate": "1.10.1",
+    "datasets": "4.0.0",
+    "bitsandbytes": "0.48.1"
+  },
+  "dataset_rows": {
+    "train": 652,
+    "samples": 11,
+    "realworld": 75
+  },
+  "hyperparameters": {
+    "quantization": "4-bit nf4, double quant",
+    "precision": "fp16",
+    "lora_r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ],
+    "num_train_epochs": 2,
+    "learning_rate": 0.0002,
+    "per_device_train_batch_size": 1,
+    "gradient_accumulation_steps": 8,
+    "max_length": 2048,
+    "loss": "completion only",
+    "seed": 42,
+    "validation": "none - fixed 2 epochs, last checkpoint",
+    "save_every": 20
+  },
+  "decoding": {
+    "do_sample": false,
+    "num_beams": 1,
+    "max_new_tokens": 160,
+    "temperature": null,
+    "top_p": null
+  },
+  "adapter_gb": 0.168
+}

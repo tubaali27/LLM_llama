@@ -1,0 +1,86 @@
+{"id": "sample-01", "colab_output": "{\"continuity_score\": 100, \"day_progress_ratio\": 100, \"flags\": [], \"confidence\": \"high\"}"}
+{"id": "sample-02", "colab_output": "{\"continuity_score\": 100, \"day_progress_ratio\": 100, \"flags\": [], \"confidence\": \"high\"}"}
+{"id": "sample-03", "colab_output": "{\"continuity_score\": 0, \"day_progress_ratio\": 20, \"flags\": [\"no_apps_detected\", \"short_session\"], \"confidence\": \"low\"}"}
+{"id": "sample-04", "colab_output": "{\"continuity_score\": 80, \"day_progress_ratio\": 85, \"flags\": [\"high_idle\", \"short_session\"], \"confidence\": \"medium\"}"}
+{"id": "sample-05", "colab_output": "{\"continuity_score\": 0, \"day_progress_ratio\": 100, \"flags\": [\"high_idle\", \"short_session\"], \"confidence\": \"low\"}"}
+{"id": "sample-06", "colab_output": "{\"continuity_score\": 85, \"day_progress_ratio\": 85, \"flags\": [\"high_idle\"], \"confidence\": \"medium\"}"}
+{"id": "sample-07", "colab_output": "{\"continuity_score\": 0, \"day_progress_ratio\": 0, \"flags\": [\"no_apps_detected\"], \"confidence\": \"low\"}"}
+{"id": "sample-08", "colab_output": "{\"continuity_score\": 100, \"day_progress_ratio\": 100, \"flags\": [], \"confidence\": \"high\"}"}
+{"id": "sample-09", "colab_output": "{\"continuity_score\": 100, \"day_progress_ratio\": 100, \"flags\": [], \"confidence\": \"high\"}"}
+{"id": "sample-10", "colab_output": "{\"continuity_score\": 0, \"day_progress_ratio\": 100, \"flags\": [\"high_idle\", \"short_session\"], \"confidence\": \"low\"}"}
+{"id": "sample-11", "colab_output": "{\"continuity_score\": 80, \"day_progress_ratio\": 85, \"flags\": [\"low_screen_diversity\", \"low_app_relevance\"], \"confidence\": \"medium\"}"}
+{"id": "real-01", "colab_output": "{\"continuity_score\": 100, \"day_progress_ratio\": 100, \"flags\": [], \"confidence\": \"high\"}"}
+{"id": "real-02", "colab_output": "{\"continuity_score\": 0, \"day_progress_ratio\": 100, \"flags\": [\"no_apps_detected\", \"short_session\"], \"confidence\": \"low\"}"}
+{"id": "real-03", "colab_output": "{\"continuity_score\": 80, \"day_progress_ratio\": 85, \"flags\": [\"high_idle\"], \"confidence\": \"medium\"}"}
+{"id": "real-04", "colab_output": "{\"continuity_score\": 0, \"day_progress_ratio\": 20, \"flags\": [\"no_apps_detected\", \"short_session\"], \"confidence\": \"low\"}"}
+{"id": "real-05", "colab_output": "{\"continuity_score\": 0, \"day_progress_ratio\": 45, \"flags\": [\"no_apps_detected\", \"high_idle\"], \"confidence\": \"low\"}"}
+{"id": "real-06", "colab_output": "{\"continuity_score\": 85, \"day_progress_ratio\": 85, \"flags\": [\"high_idle\"], \"confidence\": \"medium\"}"}
+{"id": "real-07", "colab_output": "{\"continuity_score\": 80, \"day_progress_ratio\": 85, \"flags\": [\"low_screen_diversity\", \"high_idle\"], \"confidence\": \"medium\"}"}
+{"id": "real-08", "colab_output": "{\"continuity_score\": 100, \"day_progress_ratio\": 100, \"flags\": [], \"confidence\": \"high\"}"}
+{"id": "real-09", "colab_output": "{\"continuity_score\": 85, \"day_progress_ratio\": 85, \"flags\": [\"low_screen_diversity\", \"high_idle\"], \"confidence\": \"medium\"}"}
+{"id": "real-10", "colab_output": "{\"continuity_score\": 100, \"day_progress_ratio\": 100, \"flags\": [\"high_idle\"], \"confidence\": \"low\"}"}
+{"id": "real-11", "colab_output": "{\"continuity_score\": 80, \"day_progress_ratio\": 85, \"flags\": [\"low_screen_diversity\", \"high_idle\"], \"confidence\": \"medium\"}"}
+{"id": "real-12", "colab_output": "{\"continuity_score\": 0, \"day_progress_ratio\": 100, \"flags\": [\"no_apps_detected\"], \"confidence\": \"low\"}"}
+{"id": "real-13", "colab_output": "{\"continuity_score\": 85, \"day_progress_ratio\": 85, \"flags\": [\"low_screen_diversity\", \"low_app_relevance\"], \"confidence\": \"medium\"}"}
+{"id": "real-14", "colab_output": "{\"continuity_score\": 100, \"day_progress_ratio\": 100, \"flags\": [], \"confidence\": \"high\"}"}
+{"id": "real-15", "colab_output": "{\"continuity_score\": 100, \"day_progress_ratio\": 100, \"flags\": [], \"confidence\": \"high\"}"}
+{"id": "real-16", "colab_output": "{\"continuity_score\": 100, \"day_progress_ratio\": 100, \"flags\": [], \"confidence\": \"high\"}"}
+{"id": "real-17", "colab_output": "{\"continuity_score\": 100, \"day_progress_ratio\": 100, \"flags\": [\"high_idle\"], \"confidence\": \"low\"}"}
+{"id": "real-18", "colab_output": "{\"continuity_score\": 85, \"day_progress_ratio\": 85, \"flags\": [\"low_screen_diversity\", \"low_app_relevance\"], \"confidence\": \"medium\"}"}
+{"id": "real-19", "colab_output": "{\"continuity_score\": 80, \"day_progress_ratio\": 85, \"flags\": [\"low_screen_diversity\", \"low_app_relevance\"], \"confidence\": \"medium\"}"}
+{"id": "real-20", "colab_output": "{\"continuity_score\": 100, \"day_progress_ratio\": 100, \"flags\": [], \"confidence\": \"high\"}"}
+{"id": "real-21", "colab_output": "{\"continuity_score\": 0, \"day_progress_ratio\": 100, \"flags\": [\"high_idle\", \"short_session\"], \"confidence\": \"low\"}"}
+{"id": "real-22", "colab_output": "{\"continuity_score\": 0, \"day_progress_ratio\": 100, \"flags\": [\"high_idle\", \"short_session\"], \"confidence\": \"low\"}"}
+{"id": "real-23", "colab_output": "{\"continuity_score\": 80, \"day_progress_ratio\": 85, \"flags\": [\"high_idle\"], \"confidence\": \"medium\"}"}
+{"id": "real-24", "colab_output": "{\"continuity_score\": 40, \"day_progress_ratio\": 45, \"flags\": [\"high_idle\", \"short_session\"], \"confidence\": \"low\"}"}
+{"id": "real-25", "colab_output": "{\"continuity_score\": 40, \"day_progress_ratio\": 45, \"flags\": [\"high_idle\", \"short_session\"], \"confidence\": \"low\"}"}
+{"id": "real-26", "colab_output": "{\"continuity_score\": 80, \"day_progress_ratio\": 85, \"flags\": [\"high_idle\"], \"confidence\": \"medium\"}"}
+{"id": "real-27", "colab_output": "{\"continuity_score\": 100, \"day_progress_ratio\": 100, \"flags\": [], \"confidence\": \"high\"}"}
+{"id": "real-28", "colab_output": "{\"continuity_score\": 80, \"day_progress_ratio\": 85, \"flags\": [\"low_screen_diversity\", \"low_app_relevance\"], \"confidence\": \"medium\"}"}
+{"id": "real-29", "colab_output": "{\"continuity_score\": 100, \"day_progress_ratio\": 100, \"flags\": [], \"confidence\": \"high\"}"}
+{"id": "real-30", "colab_output": "{\"continuity_score\": 100, \"day_progress_ratio\": 100, \"flags\": [], \"confidence\": \"high\"}"}
+{"id": "real-31", "colab_output": "{\"continuity_score\": 100, \"day_progress_ratio\": 100, \"flags\": [], \"confidence\": \"high\"}"}
+{"id": "real-32", "colab_output": "{\"continuity_score\": 100, \"day_progress_ratio\": 100, \"flags\": [], \"confidence\": \"high\"}"}
+{"id": "real-33", "colab_output": "{\"continuity_score\": 100, \"day_progress_ratio\": 100, \"flags\": [\"high_idle\"], \"confidence\": \"low\"}"}
+{"id": "real-34", "colab_output": "{\"continuity_score\": 100, \"day_progress_ratio\": 100, \"flags\": [], \"confidence\": \"high\"}"}
+{"id": "real-35", "colab_output": "{\"continuity_score\": 80, \"day_progress_ratio\": 85, \"flags\": [\"high_idle\"], \"confidence\": \"medium\"}"}
+{"id": "real-36", "colab_output": "{\"continuity_score\": 85, \"day_progress_ratio\": 85, \"flags\": [\"low_screen_diversity\", \"low_app_relevance\"], \"confidence\": \"medium\"}"}
+{"id": "real-37", "colab_output": "{\"continuity_score\": 85, \"day_progress_ratio\": 85, \"flags\": [\"low_screen_diversity\", \"low_app_relevance\"], \"confidence\": \"medium\"}"}
+{"id": "real-38", "colab_output": "{\"continuity_score\": 100, \"day_progress_ratio\": 100, \"flags\": [], \"confidence\": \"high\"}"}
+{"id": "real-39", "colab_output": "{\"continuity_score\": 85, \"day_progress_ratio\": 85, \"flags\": [\"low_screen_diversity\", \"high_idle\"], \"confidence\": \"medium\"}"}
+{"id": "real-40", "colab_output": "{\"continuity_score\": 80, \"day_progress_ratio\": 85, \"flags\": [\"high_idle\"], \"confidence\": \"medium\"}"}
+{"id": "real-41", "colab_output": "{\"continuity_score\": 100, \"day_progress_ratio\": 100, \"flags\": [], \"confidence\": \"high\"}"}
+{"id": "real-42", "colab_output": "{\"continuity_score\": 85, \"day_progress_ratio\": 85, \"flags\": [\"low_screen_diversity\", \"high_idle\"], \"confidence\": \"medium\"}"}
+{"id": "real-43", "colab_output": "{\"continuity_score\": 100, \"day_progress_ratio\": 100, \"flags\": [], \"confidence\": \"high\"}"}
+{"id": "real-44", "colab_output": "{\"continuity_score\": 100, \"day_progress_ratio\": 100, \"flags\": [], \"confidence\": \"high\"}"}
+{"id": "real-45", "colab_output": "{\"continuity_score\": 100, \"day_progress_ratio\": 100, \"flags\": [], \"confidence\": \"high\"}"}
+{"id": "real-46", "colab_output": "{\"continuity_score\": 80, \"day_progress_ratio\": 85, \"flags\": [\"high_idle\"], \"confidence\": \"medium\"}"}
+{"id": "real-47", "colab_output": "{\"continuity_score\": 80, \"day_progress_ratio\": 85, \"flags\": [\"low_screen_diversity\", \"high_idle\"], \"confidence\": \"medium\"}"}
+{"id": "real-48", "colab_output": "{\"continuity_score\": 60, \"day_progress_ratio\": 65, \"flags\": [\"low_screen_diversity\", \"low_app_relevance\", \"high_idle\"], \"confidence\": \"medium\"}"}
+{"id": "real-49", "colab_output": "{\"continuity_score\": 80, \"day_progress_ratio\": 85, \"flags\": [\"low_screen_diversity\", \"high_idle\"], \"confidence\": \"medium\"}"}
+{"id": "real-50", "colab_output": "{\"continuity_score\": 85, \"day_progress_ratio\": 85, \"flags\": [\"low_screen_diversity\", \"low_app_relevance\"], \"confidence\": \"medium\"}"}
+{"id": "real-51", "colab_output": "{\"continuity_score\": 85, \"day_progress_ratio\": 85, \"flags\": [\"high_idle\"], \"confidence\": \"medium\"}"}
+{"id": "real-52", "colab_output": "{\"continuity_score\": 85, \"day_progress_ratio\": 85, \"flags\": [\"low_screen_diversity\", \"low_app_relevance\"], \"confidence\": \"medium\"}"}
+{"id": "real-53", "colab_output": "{\"continuity_score\": 40, \"day_progress_ratio\": 85, \"flags\": [\"low_screen_diversity\", \"low_continuity\"], \"confidence\": \"medium\"}"}
+{"id": "real-54", "colab_output": "{\"continuity_score\": 80, \"day_progress_ratio\": 85, \"flags\": [\"low_screen_diversity\", \"low_app_relevance\"], \"confidence\": \"medium\"}"}
+{"id": "real-55", "colab_output": "{\"continuity_score\": 100, \"day_progress_ratio\": 100, \"flags\": [], \"confidence\": \"high\"}"}
+{"id": "real-56", "colab_output": "{\"continuity_score\": 100, \"day_progress_ratio\": 100, \"flags\": [], \"confidence\": \"high\"}"}
+{"id": "real-57", "colab_output": "{\"continuity_score\": 80, \"day_progress_ratio\": 85, \"flags\": [\"low_screen_diversity\", \"high_idle\"], \"confidence\": \"medium\"}"}
+{"id": "real-58", "colab_output": "{\"continuity_score\": 85, \"day_progress_ratio\": 85, \"flags\": [\"low_screen_diversity\", \"low_app_relevance\"], \"confidence\": \"medium\"}"}
+{"id": "real-59", "colab_output": "{\"continuity_score\": 80, \"day_progress_ratio\": 85, \"flags\": [\"low_screen_diversity\", \"high_idle\"], \"confidence\": \"medium\"}"}
+{"id": "real-60", "colab_output": "{\"continuity_score\": 0, \"day_progress_ratio\": 0, \"flags\": [], \"confidence\": \"low\"}"}
+{"id": "real-61", "colab_output": "{\"continuity_score\": 80, \"day_progress_ratio\": 85, \"flags\": [\"high_idle\"], \"confidence\": \"medium\"}"}
+{"id": "real-62", "colab_output": "{\"continuity_score\": 0, \"day_progress_ratio\": 100, \"flags\": [\"no_apps_detected\"], \"confidence\": \"low\"}"}
+{"id": "real-63", "colab_output": "{\"continuity_score\": 100, \"day_progress_ratio\": 100, \"flags\": [], \"confidence\": \"high\"}"}
+{"id": "real-64", "colab_output": "{\"continuity_score\": 100, \"day_progress_ratio\": 100, \"flags\": [], \"confidence\": \"high\"}"}
+{"id": "real-65", "colab_output": "{\"continuity_score\": 80, \"day_progress_ratio\": 85, \"flags\": [\"high_idle\"], \"confidence\": \"medium\"}"}
+{"id": "real-66", "colab_output": "{\"continuity_score\": 0, \"day_progress_ratio\": 0, \"flags\": [\"no_apps_detected\", \"high_idle\"], \"confidence\": \"low\"}"}
+{"id": "real-67", "colab_output": "{\"continuity_score\": 0, \"day_progress_ratio\": 20, \"flags\": [\"no_apps_detected\", \"short_session\"], \"confidence\": \"low\"}"}
+{"id": "real-68", "colab_output": "{\"continuity_score\": 40, \"day_progress_ratio\": 65, \"flags\": [\"low_screen_diversity\", \"low_continuity\", \"low_app_relevance\"], \"confidence\": \"medium\"}"}
+{"id": "real-69", "colab_output": "{\"continuity_score\": 0, \"day_progress_ratio\": 100, \"flags\": [\"no_apps_detected\"], \"confidence\": \"low\"}"}
+{"id": "real-70", "colab_output": "{\"continuity_score\": 100, \"day_progress_ratio\": 100, \"flags\": [], \"confidence\": \"high\"}"}
+{"id": "real-71", "colab_output": "{\"continuity_score\": 80, \"day_progress_ratio\": 85, \"flags\": [\"low_screen_diversity\", \"low_app_relevance\"], \"confidence\": \"medium\"}"}
+{"id": "real-72", "colab_output": "{\"continuity_score\": 85, \"day_progress_ratio\": 85, \"flags\": [\"high_idle\"], \"confidence\": \"medium\"}"}
+{"id": "real-73", "colab_output": "{\"continuity_score\": 0, \"day_progress_ratio\": 0, \"flags\": [], \"confidence\": \"low\"}"}
+{"id": "real-74", "colab_output": "{\"continuity_score\": 0, \"day_progress_ratio\": 0, \"flags\": [], \"confidence\": \"low\"}"}
+{"id": "real-75", "colab_output": "{\"continuity_score\": 100, \"day_progress_ratio\": 100, \"flags\": [\"high_idle\"], \"confidence\": \"low\"}"}
